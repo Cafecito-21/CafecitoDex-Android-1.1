@@ -1,5 +1,5 @@
-# Cafecito Dex Android 1.1
+# Cafecito Dex Android
 
-[Descargar el APK 1.1](https://github.com/Cafecito-21/CafecitoDex-Android-1.1/releases/tag/v1.1)
+[Descargar la última versión](https://github.com/Cafecito-21/CafecitoDex-Android-1.1/releases/latest)
 
-Para Android 10 a 14. Abre la versión 1.1 y descarga el archivo CafecitoDex-Android-1.1.apk en Assets.
+Para Android 10 a 14. Abre el enlace y descarga el APK en Assets.
